@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="hu">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="A SeakR projektek hivatalos letöltőközpontja.">
+  <title>SeakR Downloads</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#" aria-label="SeakR Downloads kezdőlap"><span class="brand-mark">S</span><span>SEAKR<span class="brand-light"> / DOWNLOADS</span></span></a>
+    <a class="github-link" href="https://github.com/seakergg" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> OFFICIAL DOWNLOAD CENTER</div>
+      <h1>Made to build.<br><span>Ready to use.</span></h1>
+      <p class="hero-copy">A SeakR ökoszisztéma alkalmazásai, egy helyen. Válaszd ki a projektet, és töltsd le a legfrissebb elérhető kiadást.</p>
+      <div class="hero-meta"><span>SEAKR ECOSYSTEM</span><i></i><span>HUNGARY · GLOBAL</span></div>
+    </section>
+    <section class="section-head"><div><div class="eyebrow">PROJECTS</div><h2>Válassz alkalmazást</h2></div><span class="section-note">VERZIÓK AUTOMATIKUSAN FRISSÍTVE</span></section>
+    <section class="projects" aria-label="Letölthető projektek">
+      <article class="project-card featured" data-project="seakko">
+        <div class="card-top"><div class="project-icon icon-seakko">S<span>♟</span></div><span class="platform">WEB · ANDROID</span></div>
+        <div class="project-name-row"><h3>Seakko</h3><span class="status" id="status-seakko">Verzió keresése…</span></div>
+        <p>Önálló sakkalkalmazás webes és Android változattal.</p>
+        <div class="release-info" id="release-seakko">A kiadások ellenőrzése folyamatban.</div>
+        <div class="card-actions"><a class="download-btn" id="download-seakko" href="https://github.com/seakergg/Seakk/actions" target="_blank" rel="noreferrer">Letöltések megnyitása <span>↗</span></a><a class="source-link" href="https://github.com/seakergg/Seakk" target="_blank" rel="noreferrer">Forráskód</a></div>
+      </article>
+      <article class="project-card" data-project="seakr">
+        <div class="card-top"><div class="project-icon icon-seakr">S<span>✳</span></div><span class="platform">ANDROID · DESKTOP · WEB</span></div>
+        <div class="project-name-row"><h3>SeakR</h3><span class="status" id="status-seakr">Verzió keresése…</span></div>
+        <p>All-in-one digitális munkakörnyezet és alkalmazásplatform.</p>
+        <div class="release-info" id="release-seakr">A kiadások ellenőrzése folyamatban.</div>
+        <div class="card-actions"><a class="download-btn" id="download-seakr" href="https://github.com/seakergg/SeakR/releases" target="_blank" rel="noreferrer">Letöltések megnyitása <span>↗</span></a><a class="source-link" href="https://github.com/seakergg/SeakR" target="_blank" rel="noreferrer">Forráskód</a></div>
+      </article>
+      <article class="project-card" data-project="chase">
+        <div class="card-top"><div class="project-icon icon-chase">C<span>AI</span></div><span class="platform">ANDROID · WINDOWS · WEB</span></div>
+        <div class="project-name-row"><h3>CHASE AI</h3><span class="status" id="status-chase">Verzió keresése…</span></div>
+        <p>Személyi mesterségesintelligencia-asszisztens, folyamatos fejlesztés alatt.</p>
+        <div class="release-info" id="release-chase">A kiadások ellenőrzése folyamatban.</div>
+        <div class="card-actions"><a class="download-btn" id="download-chase" href="https://github.com/seakergg/Nova-AI/actions" target="_blank" rel="noreferrer">Fejlesztői build <span>↗</span></a><a class="source-link" href="https://github.com/seakergg/Nova-AI" target="_blank" rel="noreferrer">Forráskód</a></div>
+      </article>
+    </section>
+    <section class="notice"><span class="notice-icon">i</span><p><strong>Fontos:</strong> A hivatalos kiadások a GitHub Releases oldalakról tölthetők le. A fejlesztői build-ek időkorlátosak lehetnek, és nem feltétlenül stabil verziók.</p></section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year"></span> SEAKR</span><span>Built for curious minds.</span><a href="https://github.com/seakergg" target="_blank" rel="noreferrer">@seakergg ↗</a></footer>
+</body>
+</html>
